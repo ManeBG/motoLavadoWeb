@@ -1,26 +1,26 @@
 /* =====================================================
-   MOTOLAVADO FRAGA — Custom Styles
+   M-LAVADO Atoyac — Custom Styles
    ===================================================== */
 
 /* ── Design Tokens ────────────────────────────────── */
 :root {
-    /* ── Tokens FRAGA ──────────────────────────── */
-    --fraga-dark: #0B0F2A;
+    /* ── Tokens M-LAVADO ──────────────────────────── */
+    --m-lavado-dark: #0B0F2A;
     /* Navbar / base */
-    --fraga-yellow: #FFC107;
+    --m-lavado-yellow: #FFC107;
     /* CTA amarillo logo */
-    --fraga-yellow-hover: #e0a800;
+    --m-lavado-yellow-hover: #e0a800;
     /* Hover amarillo */
-    --fraga-magenta: #D1007A;
+    --m-lavado-magenta: #D1007A;
     /* Acento magenta logo */
-    --fraga-light: #F8F9FA;
+    --m-lavado-light: #F8F9FA;
     /* Fondos claros */
 
     /* ── Aliases internos ──────────────────────── */
-    --clr-dark: var(--fraga-dark);
-    --clr-yellow: var(--fraga-yellow);
-    --clr-yellow-dark: var(--fraga-yellow-hover);
-    --clr-magenta: var(--fraga-magenta);
+    --clr-dark: var(--m-lavado-dark);
+    --clr-yellow: var(--m-lavado-yellow);
+    --clr-yellow-dark: var(--m-lavado-yellow-hover);
+    --clr-magenta: var(--m-lavado-magenta);
     --clr-blue-ui: #0d6efd;
     --clr-text: #212529;
     --clr-muted: #6c757d;
@@ -32,7 +32,7 @@
             #1a2340 100%);
 
     /* ── Línea decorativa títulos ───────────────── */
-    --title-underline: linear-gradient(90deg, var(--fraga-dark), var(--fraga-magenta));
+    --title-underline: linear-gradient(90deg, var(--m-lavado-dark), var(--m-lavado-magenta));
 }
 
 /* ── Globals ─────────────────────────────────────── */
@@ -126,7 +126,7 @@ h2::after {
 
 /* Premium variant — magenta border para diferenciación */
 .service-card--premium {
-    border: 2px solid var(--fraga-magenta);
+    border: 2px solid var(--m-lavado-magenta);
     box-shadow: 0 6px 20px rgba(209, 0, 122, 0.12);
     position: relative;
 }
@@ -144,7 +144,7 @@ h2::after {
     position: absolute;
     top: 12px;
     right: 12px;
-    background: var(--fraga-yellow);
+    background: var(--m-lavado-yellow);
     /* flat — sin degradado */
     color: #1a0a00;
     font-size: 0.72rem;
@@ -169,13 +169,13 @@ h2::after {
 
 /* Precios: oscuro fuerte — sin verde Bootstrap */
 .service-price {
-    color: var(--fraga-dark) !important;
+    color: var(--m-lavado-dark) !important;
     font-weight: 800;
 }
 
 /* Sobrescribe text-success en los precios de las cards */
 .service-card .text-success.fw-bold {
-    color: var(--fraga-dark) !important;
+    color: var(--m-lavado-dark) !important;
 }
 
 /* ── Gallery ─────────────────────────────────────── */
@@ -203,7 +203,7 @@ h2::after {
     position: absolute;
     inset: 0;
     background: rgba(209, 0, 122, 0.52);
-    /* --fraga-magenta overlay */
+    /* --m-lavado-magenta overlay */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -231,26 +231,44 @@ h2::after {
 /* ── Trust Cards ─────────────────────────────────── */
 .trust-card {
     background: #fff;
-    border: 1px solid #e8e0f5;
-    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.07);
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    /* neutral, sin lila */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
     transition: transform 0.25s, box-shadow 0.25s;
 }
 
 .trust-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 24px rgba(200, 0, 110, 0.12);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
+    /* sombra neutra elegante */
 }
 
-/* Icon: magenta por defecto — coherente con branding */
+/* Íconos en magenta de marca — tamaño y peso uniforme */
 .trust-icon {
-    font-size: 2.2rem;
-    color: var(--fraga-magenta);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     line-height: 1;
     transition: color 0.25s;
 }
 
-.trust-card:hover .trust-icon {
-    color: var(--fraga-dark);
+/* El fondo circular va en el i — con tamaño y color explícitos */
+.trust-icon i {
+    font-size: 2.3rem !important;
+    color: var(--m-lavado-magenta) !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(209, 0, 122, 0.08);
+    padding: 14px;
+    border-radius: 50%;
+    line-height: 1;
+    transition: color 0.25s, background 0.25s;
+}
+
+.trust-card:hover .trust-icon i {
+    color: var(--m-lavado-dark) !important;
+    background: rgba(11, 15, 42, 0.06);
 }
 
 /* ── Reservation Form ────────────────────────────── */
