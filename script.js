@@ -1,5 +1,5 @@
 /* ====================================================
-   MOTOLAVADO FRAGA — script.js
+   M-LAVADO Atoyac — script.js
    ==================================================== */
 
 /* ── 1. Fecha mínima = HOY (hora local, no UTC) ──────── */
